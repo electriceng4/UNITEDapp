@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAGA Assistant</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="chat_title">Chat</string>
+    <string name="calendar_title">Calendar</string>
+    <string name="inbox_title">Inbox</string>
+    <string name="chat_hint">Type a message...</string>
+    <string name="send">Send</string>
+    <string name="search_hint">Search captured items</string>
+    <string name="empty_state">Nothing here yet. Try ingesting new information!</string>
+    <string name="clear_conversation">Clear conversation</string>
+    <string name="analyzing">Analyzing...</string>
+</resources>
